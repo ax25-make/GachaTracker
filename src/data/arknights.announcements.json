@@ -1,6 +1,71 @@
 {
   "announcements": [
     {
+      "id": "1691",
+      "title": "My Little Pony Collab Event",
+      "url": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1691.html",
+      "main": {
+        "start": "2026-12-17T08:00:00-07:00",
+        "end": "2026-12-27T03:59:59-07:00"
+      },
+      "ranges": [
+        {
+          "start": "2026-12-17T08:00:00-07:00",
+          "end": "2026-12-27T03:59:59-07:00"
+        },
+        {
+          "start": "2026-12-17T08:00:00-07:00",
+          "end": "2027-01-07T03:59:59-07:00"
+        }
+      ]
+    },
+    {
+      "id": "1687",
+      "title": "Bolívar Diagnosed",
+      "url": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1687.html",
+      "main": {
+        "start": "2026-12-17T08:00:00-07:00",
+        "end": "2026-12-24T03:59:59-07:00"
+      },
+      "ranges": [
+        {
+          "start": "2026-12-17T08:00:00-07:00",
+          "end": "2026-12-24T03:59:59-07:00"
+        },
+        {
+          "start": "2026-12-17T08:00:00-07:00",
+          "end": "2026-12-27T03:59:59-07:00"
+        },
+        {
+          "start": "2026-12-17T08:00:00-07:00",
+          "end": "2026-12-31T03:59:59-07:00"
+        },
+        {
+          "start": "2026-12-17T08:00:00-07:00",
+          "end": "2026-12-30T03:59:59-07:00"
+        },
+        {
+          "start": "2026-12-17T08:00:00-07:00",
+          "end": "2027-01-07T03:59:59-07:00"
+        }
+      ]
+    },
+    {
+      "id": "1682",
+      "title": "Season #5 Battleplan Obliteration",
+      "url": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1682.html",
+      "main": {
+        "start": "2026-12-10T08:00:00-07:00",
+        "end": "2026-12-24T03:59:59-07:00"
+      },
+      "ranges": [
+        {
+          "start": "2026-12-10T08:00:00-07:00",
+          "end": "2026-12-24T03:59:59-07:00"
+        }
+      ]
+    },
+    {
       "id": "1656",
       "title": "The Masses' Travels Rerun",
       "url": "https://ark-us-static-online.yo-star.com/announce/Android/announcement/1656.html",
